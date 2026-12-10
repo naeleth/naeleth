@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.webp" alt="nael.eth banner" width="100%" />
+</p>
+
 # nael.eth
 
 Independent Research & Development
